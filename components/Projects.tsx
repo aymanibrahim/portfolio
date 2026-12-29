@@ -6,6 +6,14 @@ import { Project } from '../types';
 
 const projects: Project[] = [
   {
+    title: "E-Commerce DataOps Automation",
+    challenge: "Sales, customer, product and marketing data were distributed across separate CSV files, making reliable consolidation, data-quality monitoring and KPI reconciliation difficult.",
+    solution: "Built a reproducible Python and Pandas ETL workflow that archives raw inputs, validates schemas and business rules, preserves rejected-row lineage, publishes SQLite and CSV outputs, and feeds a read-only Streamlit dashboard.",
+    techStack: ["Pytest", "Pandas", "GitHub Actions", "SQLite", "Streamlit", "Python"],
+    impact: "Demonstrates traceable multi-source ingestion, explicit data-quality controls, accepted/rejected record handling, reconciled KPI reporting, automated testing and a live synthetic-data dashboard.",
+    githubLink: "https://github.com/aymanibrahim/ecommerce-dataops-automation"
+  },
+  {
     title: "Telecom Customer Churn Prediction",
     challenge: "Churn models focus solely on billing data, ignoring network quality factors and infrastructure data silos.",
     solution: "Built pipeline integrating infrastructure and behavioral data with geospatial enrichment and ML modeling.",
@@ -20,14 +28,6 @@ const projects: Project[] = [
     techStack: ["MySQL", "MongoDB", "Apache Airflow", "Apache Spark", "Tableau", "Python"],
     impact: "Single source of truth, real-time dashboards, predictive analytics enabled.",
     githubLink: "https://github.com/aymanibrahim/ecommerce"
-  },
-  {
-    title: "Data Pipeline Automation with Airflow",
-    challenge: "Manual data updates, no pipeline visibility, inconsistent schedules.",
-    solution: "End-to-end automated workflows with DAGs, error handling, monitoring dashboard.",
-    techStack: ["Apache Airflow", "Python", "PostgreSQL"],
-    impact: "Zero manual intervention, full transparency, proactive issue detection.",
-    githubLink: "https://github.com/aymanibrahim/data-pipeline-airflow"
   }
 ];
 
