@@ -18,6 +18,7 @@ export interface ProblemSolution {
 }
 
 export interface Project {
+  image: string;
   title: string;
   challenge: string;
   solution: string;
