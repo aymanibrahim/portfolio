@@ -18,13 +18,14 @@ export interface ProblemSolution {
 }
 
 export interface Project {
-  image: string;
+  image?: string;
   title: string;
   challenge: string;
   solution: string;
   techStack: string[];
   impact: string;
   githubLink: string;
+  demoLink?: string;
 }
 
 export interface ExperienceItem {
