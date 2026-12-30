@@ -6,7 +6,7 @@ import { Project } from '../types';
 
 const projects: Project[] = [
   {
-    image: "public/projects/ecommerce-dataops-automation-overview.png",
+    image: "public/projects/ecommerce-dataops-automation.jpeg",
     title: "E-Commerce DataOps Automation",
     challenge: "Sales, customer, product and marketing data were split across separate CSV files with no trusted reporting layer.",
     solution: "Built a Python and Pandas ETL workflow with validation, rejected-row lineage, SQLite persistence and a Streamlit dashboard.",
